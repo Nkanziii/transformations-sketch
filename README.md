@@ -10,4 +10,6 @@ When they appeared in the slides, it felt strangely personal. A small moment of 
 While building the piece, I noticed something unexpected. The longer you look at it, the more it seems to pull you in. Your eyes start tracing the loops and spirals without permission. When you finally look away, the patterns linger — almost as if they’ve imprinted themselves behind your eyelids. It becomes playful, slightly disorienting, but impossible to ignore.
 
 That feeling gave the work its title: Are My Eyes Tripping?
+
+I was interested in how traditional Persian rug designs function as pre-digital generative systems — using repetition, symmetry, and rule-based structure to create complexity. I translated these ideas into code, treating each motif as a modular unit that could be recombined algorithmically.
 </p>
